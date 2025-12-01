@@ -1,0 +1,34 @@
+[
+  {
+    "Subject": "ООП",
+    "GroupNumber": "К-25",
+    "Specialization": "Комп'ютерні науки",
+    "Lecturer": "Омельчук Л. Л.",
+    "Course": 2,
+    "Schedule": [
+      "Четвер"
+    ]
+  },
+  {
+    "Subject": "Математичний аналіз",
+    "GroupNumber": "К-16",
+    "Specialization": "Комп'ютерні науки",
+    "Lecturer": "Молодцов О. І.",
+    "Course": 1,
+    "Schedule": [
+      "Понеділок",
+      "Вівторок"
+    ]
+  },
+  {
+    "Subject": "Мат. логіка",
+    "GroupNumber": "К-26",
+    "Specialization": "Комп. науки",
+    "Lecturer": "Шкільняк С.С.",
+    "Course": 2,
+    "Schedule": [
+      "Середа",
+      "Четвер"
+    ]
+  }
+]
